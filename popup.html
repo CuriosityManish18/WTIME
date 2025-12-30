@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Timer</title>
+  <!-- Import Geist font from Google Fonts for the popup only -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>Focus Timer</h1>
+      <div class="status-indicator"></div>
+    </div>
+
+    <!-- Tracking Toggle -->
+    <div class="toggle-section">
+      <div class="toggle-container">
+        <p class="toggle-text">Loading...</p>
+        <button class="toggle-switch"></button>
+      </div>
+    </div>
+
+    <!-- Site Input -->
+    <form class="input-section">
+      <input
+        type="text"
+        class="input-field"
+        placeholder="e.g. chat.openai.com"
+      />
+      <button type="submit" class="add-button">Add</button>
+    </form>
+
+    <!-- Tracked Sites -->
+    <div class="sites-header">
+      <h2 class="sites-title">Tracked Sites</h2>
+    </div>
+
+    <div class="sites-list" id="sitesList"></div>
+
+    <div class="empty-state" id="emptyState">
+      Add a domain like <strong>chat.openai.com</strong> or <strong>figma.com</strong> to begin tracking.
+    </div>
+
+    <!-- Reset Button -->
+    <div class="reset-button">
+      <button class="reset-link" type="button">Reset all time</button>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

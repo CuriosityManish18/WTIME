@@ -1,0 +1,84 @@
+
+/* Floating timer widget styling; Geist fonts loaded via injected Google Fonts link */
+
+#fst-timer-widget {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  font-family: "Geist", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+/* Timer widget design matching provided code */
+#fst-timer-widget .timer-card {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+#fst-timer-widget .logo {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: #10b981;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+#fst-timer-widget .logo-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #ffffff;
+  animation: fst-circlePulse 2s ease-in-out infinite;
+}
+
+#fst-timer-widget .domain {
+  font-size: 14px;
+  font-family: "Geist", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  color: #6b7280;
+}
+
+#fst-timer-widget .time {
+  font-size: 14px;
+  font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace !important;
+  letter-spacing: 0.04em;
+  color: #111827;
+}
+
+#fst-timer-widget .close-btn {
+  margin-left: 4px;
+  border: none;
+  background: none;
+  padding: 0 4px;
+  font-size: 14px;
+  line-height: 1;
+  color: #6b7280;
+  cursor: pointer;
+  flex-shrink: 0;
+
+  font-family: "Geist", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+#fst-timer-widget .close-btn:hover {
+  color: #111827;
+}
+
+@keyframes fst-circlePulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(0.7);
+    opacity: 0.4;
+  }
+}
